@@ -1,0 +1,23 @@
+product_id,product_name,category,list_price
+P001,Wireless Mouse,Electronics,25.0
+P002,Mechanical Keyboard,Electronics,70.0
+P003,USB-C Hub,Electronics,45.0
+P004,Laptop Stand,Furniture,35.0
+P005,Webcam HD,Electronics,60.0
+P006,Noise Cancelling Headphones,Electronics,
+P007,Bluetooth Speaker,Electronics,90.0
+P008,Phone Case,Electronics,15.0
+P009,Screen Protector,Electronics,10.0
+P010,Power Bank,Electronics,40.0
+P011,Office Chair,Furniture,220.0
+P012,Desk Lamp,Furniture,30.0
+P013,Standing Desk,Furniture,450.0
+P014,Monitor 24in,Electronics,160.0
+P015,Monitor 27in,Electronics,260.0
+P016,Notebook Pack,Stationery,12.0
+P017,Gel Pens,Stationery,8.0
+P018,Desk Organizer,Stationery,18.0
+P019,Whiteboard,Stationery,55.0
+P020,Backpack,Accessories,65.0
+P004,Laptop Stand,Furniture,35.0
+P017,Gel Pens,Stationery,8.0
